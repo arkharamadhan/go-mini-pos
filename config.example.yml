@@ -1,0 +1,18 @@
+app:
+  name: "go-mini-pos"
+  env: "local"
+  port: "9090"
+
+log:
+  level: "debug"
+  format: "text"
+
+db:
+  host: "localhost"
+  port: "5432"
+  user: "postgres"
+  password: "your_password"
+  name: "go_mini_pos"
+  sslmode: "disable"
+  max_open_conns: 25
+  max_idle_conns: 5
